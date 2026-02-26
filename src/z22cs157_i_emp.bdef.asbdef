@@ -1,0 +1,12 @@
+unmanaged implementation in class zbp_22cs157_i_emp unique;
+strict ( 2 );
+
+define behavior for Z22CS157_I_EMP alias EMP
+late numbering
+lock master
+authorization master ( instance )
+{
+  create;
+  update;
+  delete;
+}
